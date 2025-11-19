@@ -1,12 +1,11 @@
-import './App.css'
+import Game from './Game.jsx';
 
 function App() {
-
   return (
     <>
-      pms zahid
+      <Game />
     </>
   )
 }
 
-export default App
+export default App;
